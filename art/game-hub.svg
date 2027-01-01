@@ -1,0 +1,18 @@
+﻿<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="felt" cx=".7" cy=".45" r=".8"><stop stop-color="#147765"/><stop offset=".66" stop-color="#093730"/><stop offset="1" stop-color="#051e1e"/></radialGradient>
+ <linearGradient id="card" x2=".8" y2="1"><stop stop-color="#fffbee"/><stop offset="1" stop-color="#cee4d8"/></linearGradient>
+ <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#91eac7" opacity=".25"/></pattern>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-opacity=".45"/></filter>
+ <path id="spade" d="M0 -65C-22 -39 -68 -19 -61 15Q-53 57 -8 34L-24 66H24L8 34Q53 57 61 15C68 -19 22 -39 0 -65"/>
+</defs>
+<path fill="url(#felt)" d="M0 0H960V600H0Z"/><path fill="url(#dots)" d="M0 0H960V600H0Z"/>
+<g stroke="#54deb2" stroke-opacity=".25" fill="none"><circle cx="715" cy="300" r="270"/><circle cx="715" cy="300" r="282"/><circle cx="715" cy="300" r="216" stroke-dasharray="4 12" stroke-width="6"/></g>
+<g font-family="Arial,sans-serif" font-weight="bold">
+<text x="73" y="171" fill="#78ffd2" font-size="21" letter-spacing="5">COMING SOON</text>
+<g font-size="117" letter-spacing="-7"><text x="65" y="292" fill="#fafff5">Game</text><text x="65" y="399" fill="#78ffd2">Hub</text></g>
+<g filter="url(#shadow)" transform="translate(593 257) rotate(-17)"><rect x="-107" y="-151" width="214" height="302" rx="18" fill="url(#card)"/><text x="-91" y="-99" font-size="45" fill="#df465c">A</text><path d="M-75 -78c-19 -28 -40 1 0 24 40 -23 19 -52 0 -24" fill="#df465c"/><path d="M0 -31C-64 -114 -139 -12 0 74 139 -12 64 -114 0 -31" fill="#df465c"/></g>
+<g filter="url(#shadow)" transform="translate(752 302) rotate(14)" fill="#06362f"><rect x="-107" y="-151" width="214" height="302" rx="18" fill="url(#card)"/><text x="-91" y="-99" font-size="45">A</text><use href="#spade"/><use href="#spade" transform="translate(-75 -73) scale(.24)"/><use href="#spade" transform="translate(75 107) scale(.24)"/></g>
+</g>
+<g transform="translate(580 451) rotate(-12)" filter="url(#shadow)"><rect x="-61" y="-51" width="122" height="122" rx="25" fill="#149572"/><rect x="-61" y="-65" width="122" height="122" rx="25" fill="#75ffce"/><g fill="#06362f"><circle cy="-4" r="10"/><circle cx="-31" cy="-35" r="10"/><circle cx="31" cy="-35" r="10"/><circle cx="-31" cy="27" r="10"/><circle cx="31" cy="27" r="10"/></g></g>
+</svg>
